@@ -65,7 +65,7 @@ def build_cover():
     p50 = m.get("unit_economics", {}).get("scenarios", {}).get("p50_net_usd", 0)
 
     # Gold pill
-    draw.rounded_rectangle([64, 58, 430, 96], radius=19, fill=(251, 191, 36))
+    draw.rounded_rectangle([64, 58, 480, 96], radius=19, fill=(251, 191, 36))
     draw.text((84, 67), "PETFINDER.MY · AI FUR GOOD HACKATHON", fill=(11, 61, 59), font=get_font(16, bold=True))
 
     draw.text((64, 128), "FurFund AI", fill=(255, 253, 249), font=get_serif(78))
