@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+*.log
+__pycache__
+.pytest_cache
+data_audit
+data_audit_cpu
+*.zip
+*.tar.gz
+.env
+*.token
+access_token
+kaggle.json
+credentials.json
+artifacts/kaggle_out
+deliverables/_video_build

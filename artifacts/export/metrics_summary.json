@@ -1,0 +1,93 @@
+{
+  "model1": {
+    "n_images": 9912,
+    "exact_dup_grouped": 19,
+    "mean_rmse": 20.591,
+    "ridge_flags_rmse": 20.596,
+    "lgbm_flags_rmse": 20.611,
+    "single_task_f0_rmse": 18.939,
+    "multitask_f0_rmse": 18.818,
+    "multitask_rmse": 18.797,
+    "multitask_spearman": 0.36,
+    "attr_macro_auc": 0.845,
+    "conformal_q80": 22.04,
+    "conformal_q90": 31.18,
+    "onnx_quantization": "FP32",
+    "onnx_size_mb": 17.73,
+    "onnx_mae_diff": 1e-05,
+    "fold_rmses": [
+      18.818,
+      18.352,
+      19.275,
+      18.663,
+      18.867
+    ]
+  },
+  "model2": {
+    "n_profiles": 14993,
+    "n_rescuers": 5595,
+    "longstay_base_rate": 0.28,
+    "prior_logloss": 1.4654,
+    "logreg_tab": {
+      "qwk": 0.3289,
+      "longstay_auc": 0.7138,
+      "longstay_pr_auc": 0.4889,
+      "logloss": 1.3923
+    },
+    "tab_qwk": 0.3651,
+    "tab_longstay_auc": 0.7442,
+    "tab_text": {
+      "qwk": 0.3626,
+      "longstay_auc": 0.7452,
+      "longstay_pr_auc": 0.5329,
+      "logloss": 1.3899
+    },
+    "mm_qwk": 0.394,
+    "mm_longstay_auc": 0.7581,
+    "mm_longstay_pr_auc": 0.5443,
+    "mm_logloss": 1.3776,
+    "naive_cv_mm": {
+      "qwk": 0.4329,
+      "longstay_auc": 0.796,
+      "longstay_pr_auc": 0.605,
+      "logloss": 1.3152
+    },
+    "leakage_gap_auc": 0.0379,
+    "leakage_gap_qwk": 0.039,
+    "brier_before": 0.167,
+    "brier_after": 0.167,
+    "ece_before": 0.0108,
+    "ece_after": 0.0081,
+    "cal_temperature": 1.047,
+    "cal_bias": -0.021,
+    "tree_parity_max_diff_m5": 1.79e-07,
+    "tree_parity_max_diff_mb": 1.27e-07
+  },
+  "model4": {
+    "roc_auc_cv": 0.99589,
+    "roc_auc_logreg_cv": 0.99279,
+    "pr_auc_cv": 0.99437,
+    "recall_at_1fpr": 0.9225,
+    "ood_roc_auc": 0.99505,
+    "ood_recall": 0.901,
+    "rm_saved_per_1k": 180.2
+  },
+  "unit_economics": {
+    "cost_per_1k_mau_static_usd": 0.0,
+    "cost_per_1k_mau_workers_d1_usd": 0.08,
+    "cost_per_1k_mau_cloud_llm_comparison_usd": 14.5,
+    "scenarios": {
+      "p10_net_usd": 144.04,
+      "p50_net_usd": 234.94,
+      "p90_net_usd": 370.1,
+      "p50_net_rm": 1010.22
+    },
+    "assumptions": {
+      "card_price_rm": 12,
+      "card_price_usd": 2.8,
+      "milestone_avg_rm": 45,
+      "milestone_avg_usd": 10.5,
+      "n_simulations": 10000
+    }
+  }
+}
