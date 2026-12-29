@@ -1,4 +1,4 @@
-import * as ort from 'onnxruntime-web';
+import * as ort from 'onnxruntime-web/wasm';
 import { ATTR_NAMES, type CropCandidate, type SmartCropResult, type VisionPrediction } from './types';
 
 const MEAN = [0.485, 0.456, 0.406];

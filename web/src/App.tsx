@@ -35,7 +35,12 @@ export default function App() {
     );
   }
 
-  const [tab, setTab] = useState<TabId>('pawstudio');
+  const initialTab = ((): TabId => {
+    const t = params.get('tab');
+    if (t === 'rescueboost' || t === 'pawquest' || t === 'impact' || t === 'pawstudio') return t;
+    return 'pawstudio';
+  })();
+  const [tab, setTab] = useState<TabId>(initialTab);
   const [modelReady, setModelReady] = useState(false);
   const [modelError, setModelError] = useState<string | null>(null);
   const [twins, setTwins] = useState<ShelterTwin[]>([]);
@@ -83,10 +88,10 @@ export default function App() {
   const totalRaisedRM = ledger.reduce((a, b) => a + b.shelterRM, 0);
 
   const navItems: { id: TabId; label: string; badge: string; icon: any }[] = [
-    { id: 'pawstudio', label: 'PawStudio', badge: 'ONNX Vision', icon: Sparkles },
-    { id: 'rescueboost', label: 'RescueBoost', badge: 'Risk & Care', icon: HeartPulse },
-    { id: 'pawquest', label: 'PawQuest', badge: 'Anti-Bot', icon: Trophy },
-    { id: 'impact', label: 'Impact & Model Card', badge: '$0/1k MAU', icon: BarChart3 },
+    { id: 'pawstudio', label: 'PawStudio', badge: 'Vision', icon: Sparkles },
+    { id: 'rescueboost', label: 'RescueBoost', badge: 'Risk', icon: HeartPulse },
+    { id: 'pawquest', label: 'PawQuest', badge: 'Guard', icon: Trophy },
+    { id: 'impact', label: 'Impact', badge: '$0/1k', icon: BarChart3 },
   ];
 
   return (
@@ -132,7 +137,7 @@ export default function App() {
             </div>
           </div>
 
-          <nav className="flex gap-1.5 overflow-x-auto pb-0.5 lg:pb-0">
+          <nav className="flex shrink-0 gap-1 overflow-x-auto pb-0.5 lg:overflow-visible lg:pb-0">
             {navItems.map((item) => {
               const Icon = item.icon;
               const active = tab === item.id;

@@ -452,7 +452,7 @@ export function PawStudioTab({
           <p className="mt-3 text-sm font-semibold text-teal-950">
             {modelReady
               ? 'Scoring your photo with MobileNetV3 ONNX in WebAssembly…'
-              : 'Loading quantized multi-task ONNX model into browser memory…'}
+              : 'Loading multi-task ONNX model into browser memory…'}
           </p>
           <p className="mt-1 text-xs text-ink-500">
             Zero images ever leave your device — 100% client-side inference.
